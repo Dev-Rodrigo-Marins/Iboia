@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+
+    <!-- Libera HTTP para tudo -->
+    <base-config cleartextTrafficPermitted="true" />
+
+    <!-- Libera HTTP especificamente para seu servidor -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">204.216.132.130</domain>
+    </domain-config>
+
+</network-security-config>
